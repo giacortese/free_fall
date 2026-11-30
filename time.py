@@ -3,5 +3,6 @@ import math
 gravity = 9.81
 height = 10
 time = math.sqrt(2* height/gravity)
-print("An object dropped from ", height, "m will drop in ", time, " s")
+time_round = round(time, 2)
+print("An object dropped from ", height, "m will drop in ", time_round, " s")
 
