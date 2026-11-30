@@ -1,0 +1,26 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Free Fall
+message: >-
+  Free to use software to compute the distance and time in a
+  free fall.
+type: software
+authors:
+  - given-names: Peter
+    family-names: Jongenburger
+    email: p.m.jongenburger@tudelft.nl
+    affiliation: TU Delft
+  - given-names: Giacomo
+    family-names: Cortese
+    email: g.cortese@tudelft.nl
+    affiliation: TU Delft
+repository-code: 'https://github.com/giacortese/free_fall'
+abstract: >-
+  Free to use software to compute the distance and time in a
+  free fall.
+license: MIT
+commit: 2afcb3e58e4f0a6ee89c1e283d579fd0c93c49c3
+date-released: '2026-11-30'
+
