@@ -4,3 +4,4 @@ time = 2.0
 velocity = gravity * time
 velocity_kph = velocity * 3.6
 print("After", time, "s a free falling object reaches ", velocity_kph, "kph")
+print("or ", velocity, "m/s")
