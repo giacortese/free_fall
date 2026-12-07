@@ -4,5 +4,4 @@ gravity = 9.81
 height = 10
 time = math.sqrt(2* height/gravity)
 time_round = round(time, 2)
-print("A stone dropped from ", height, "m will drop in ", time_round, " s")
-
+print("A stone dropped from ", height, "m hits the ground in ", time_round, " s")
