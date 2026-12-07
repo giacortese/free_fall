@@ -6,4 +6,4 @@ velocity = gravity * time
 velocity_kph = velocity * 3.6
 print("After", time, "s a free falling object reaches ", velocity_kph, "kph")
 print("or ", velocity, "m/s")
-print("under a gravity of ", gravity, "m/s2")
+print("under Earth gravity of ", gravity, "m/s2")
